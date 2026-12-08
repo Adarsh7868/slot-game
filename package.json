@@ -1,0 +1,24 @@
+{
+  "name": "fair-slots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Provably fair 5-reel slot machine: React + Vite frontend, Node + Express backend, with HMAC-SHA256 reel stops and an exactly computed RTP.",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c magenta,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client && npm run build -w server",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client",
+    "simulate": "npm run simulate -w server --"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
