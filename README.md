@@ -4,7 +4,7 @@ A simple provably fair slot machine: 5 reels, 3 rows, 10 paylines. Frontend is R
 
 I built it to learn how slot machines work under the hood: how reel strips and a paytable decide the RTP, how to calculate that RTP exactly instead of guessing, and how a player can check that a spin wasn't rigged.
 
-![screenshot](docs/screenshots/game.png)
+![Fair Slots demo: three spins, the reels stop one after another, and the last spin wins on three paylines that light up across the reels](docs/demo.gif)
 
 ## How it works
 
